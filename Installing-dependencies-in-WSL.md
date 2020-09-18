@@ -1,0 +1,1 @@
+Here I will describe how to install Python and Lua + dependencies inside WSL and have VSCode utilize them.
