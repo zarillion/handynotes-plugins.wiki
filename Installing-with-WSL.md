@@ -51,7 +51,7 @@ Make sure your SSH key is configured and registered with GitHub. Copying an exis
 
 # Clone and Install the Plugins
 
-We are now ready to clone a copy of the source repository from GitHub. The project *must* be cloned outside of WSL or it will cause issues with the Battle.net client. For this example we will clone to `C:\\handynotes-plugins`.
+We are now ready to clone a copy of the source repository from GitHub. The project *must* be cloned outside of WSL or it will cause issues with the Battle.net client<sup>1</sup>. For this example we will clone to `C:\\handynotes-plugins`.
 
 ```
 cd /mnt/c/
@@ -66,6 +66,8 @@ python install.py -c /mnt/c/Program\ Files\ \(x86\)/World\ of\ Warcraft/_retail_
 ```
 
 Change `_retail_` to `_beta_` or `_ptr_` to install the plugins for Beta/PTR servers.
+
+<sub>**[1]** The Battle.net client gets stuck in an infinite update loop if *any* addon file or directory is symlinked to a WSL network path like `\\wsl$\Ubuntu\...`.</sub>
 
 # Editing in Visual Studio Code
 
