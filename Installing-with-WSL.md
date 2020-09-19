@@ -13,9 +13,10 @@ We also recommend you install [Windows Terminal](https://docs.microsoft.com/en-u
 Next we'll install our language dependencies, Lua and Python.
 
 ```
-sudo apt-get update
-sudo apt-get install python-is-python3
-sudo apt-get install lua5.3 liblua5.3-dev luarocks
+sudo apt update
+sudo apt install git-lfs
+sudo apt install python-is-python3
+sudo apt install lua5.3 liblua5.3-dev luarocks
 sudo luarocks install luacheck
 ```
 
@@ -33,9 +34,29 @@ Lua 5.3.3  Copyright (C) 1994-2016 Lua.org, PUC-Rio
 Next you will want to configure Git with your username and email to match your GitHub account.
 
 ```
-git config --global user.name "Zarillion"
-git config --global user.email "zarillion@zarillion.com"
+git config --global user.name "<username>"
+git config --global user.email "<email>"
 git config --global pull.rebase true
 ```
 
 The last command (`pull.rebase true`) tells Git to not create a merge commit every time you run a `git pull`, and instead attempt to keep the history nice and linear with a rebase.
+
+Lastly, make sure your SSH key is configured and registered with GitHub. Copying an existing key or creating new keys is outside the scope of this doc, but you can find more [information here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh).
+
+# Clone and Install the Plugins
+
+We are now ready to clone a copy of the source repository from GitHub:
+
+```
+cd $HOME
+git clone git@github.com:zarillion/handynotes-plugins.git
+```
+
+Once cloned, you can installed the plugins to your `AddOns/` directory using the `install.py` script. *You must run Windows Terminal as Administrator for the symlink creation to work!*
+
+```
+cd handynotes-plugins/
+python install.py -c /mnt/c/Program\ Files\ \(x86\)/World\ of\ Warcraft/_retail_/Interface/Addons
+```
+
+Change `_retail_` to `_beta_` or `_ptr_` to install the plugins for Beta/PTR servers.
