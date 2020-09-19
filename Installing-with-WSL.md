@@ -41,7 +41,7 @@ git config --global pull.rebase true
 
 The last command (`pull.rebase true`) tells Git to not create a merge commit every time you run a `git pull`, and instead attempt to keep the history nice and linear with a rebase.
 
-Lastly, make sure your SSH key is configured and registered with GitHub. Copying an existing key or creating new keys is outside the scope of this doc, but you can find more [information here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh).
+Make sure your SSH key is configured and registered with GitHub. Copying an existing key or creating new keys is outside the scope of this doc, but you can find more [information here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh).
 
 # Clone and Install the Plugins
 
@@ -52,7 +52,7 @@ cd $HOME
 git clone git@github.com:zarillion/handynotes-plugins.git
 ```
 
-Once cloned, you can installed the plugins to your `AddOns/` directory using the `install.py` script. *You must run Windows Terminal as Administrator for the symlink creation to work!*
+Once cloned, you can install the plugins to your `AddOns/` directory using the `install.py` script. *You must run Windows Terminal as Administrator for the symlink creation to work!*
 
 ```
 cd handynotes-plugins/
@@ -63,4 +63,4 @@ Change `_retail_` to `_beta_` or `_ptr_` to install the plugins for Beta/PTR ser
 
 # Editing in Visual Studio Code
 
-To work on the project in Code, install the [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) extension. This will allow you to open the project folder inside WSL and use all editor features seamlessly as if the project folder was a local Windows folder. Any extensions it then recommends (like the [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extension) will then be installed *inside* the WSL host.
+To work on the project in Code, install the [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) extension. This will allow you to open the project folder inside WSL and use all editor features seamlessly as if the project folder was a local Windows folder. Any extensions it then recommends (like the [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extension) will be installed *inside* the WSL host.
