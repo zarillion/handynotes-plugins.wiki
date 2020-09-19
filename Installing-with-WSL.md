@@ -67,7 +67,7 @@ python install.py -c /mnt/c/Program\ Files\ \(x86\)/World\ of\ Warcraft/_retail_
 
 Change `_retail_` to `_beta_` or `_ptr_` to install the plugins for Beta/PTR servers.
 
-<sub>**[1]** The Battle.net client gets stuck in an infinite update loop if *any* addon file or directory is symlinked to a WSL network path like `\\wsl$\Ubuntu\...`.</sub>
+<sub>**[1]** The Battle.net client gets stuck in an infinite update loop if *any* addon file or directory is symlinked to a WSL network path like `\\wsl$\Ubuntu\...`</sub>
 
 # Editing in Visual Studio Code
 
