@@ -21,7 +21,7 @@ Next we'll install our language dependencies, Lua and Python.
 ```
 sudo apt update
 sudo apt install git-lfs tig
-sudo apt install python-is-python3
+sudo apt install python-is-python3 pylint
 sudo apt install lua5.3 liblua5.3-dev luarocks
 sudo luarocks install luacheck
 ```
@@ -51,17 +51,17 @@ Make sure your SSH key is configured and registered with GitHub. Copying an exis
 
 # Clone and Install the Plugins
 
-We are now ready to clone a copy of the source repository from GitHub:
+We are now ready to clone a copy of the source repository from GitHub. The project *must* be cloned outside of WSL or it will cause issues with the Battle.net client. For this example we will clone to `C:\\handynotes-plugins`.
 
 ```
-cd $HOME
+cd /mnt/c/
 git clone git@github.com:zarillion/handynotes-plugins.git
 ```
 
 Once cloned, you can install the plugins to your `AddOns/` directory using the `install.py` script. *You must run Windows Terminal as Administrator for the symlink creation to work!*
 
 ```
-cd handynotes-plugins/
+cd /mnt/c/handynotes-plugins
 python install.py -c /mnt/c/Program\ Files\ \(x86\)/World\ of\ Warcraft/_retail_/Interface/Addons
 ```
 
@@ -69,4 +69,4 @@ Change `_retail_` to `_beta_` or `_ptr_` to install the plugins for Beta/PTR ser
 
 # Editing in Visual Studio Code
 
-To work on the project in Code, install the [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) extension. This will allow you to open the project folder inside WSL and use all editor features seamlessly as if the project folder was a local Windows folder. Any extensions it then recommends (like the [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extension) will be installed *inside* the WSL host.
+To work on the project in Code, install the [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) extension. This will allow you to open the project folder inside the WSL environment and allow the [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) and [Lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua) extensions to utilize the interpreters we installed above.
