@@ -60,3 +60,7 @@ python install.py -c /mnt/c/Program\ Files\ \(x86\)/World\ of\ Warcraft/_retail_
 ```
 
 Change `_retail_` to `_beta_` or `_ptr_` to install the plugins for Beta/PTR servers.
+
+# Editing in Visual Studio Code
+
+To work on the project in Code, install the [Remote - WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl) extension. This will allow you to open the project folder inside WSL and use all editor features seamlessly as if the project folder was a local Windows folder. Any extensions it then recommends (like the [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extension) will then be installed *inside* the WSL host.
