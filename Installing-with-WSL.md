@@ -1,5 +1,11 @@
 Here I will describe how to install Python and Lua + dependencies inside WSL and have VSCode utilize them.
 
+* [Enable and Install Ubuntu](#enable-and-install-ubuntu-latest)
+* [Install Dependencies](#install-dependencies)
+* [Configure Git](#configure-git)
+* [Clone/Install the Plugins](#clone-and-install-the-plugins)
+* [Editing in Visual Studio Code](#editing-in-visual-studio-code)
+
 # Enable and Install Ubuntu (latest)
 
 Follow the [instructions here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to enable WSL 2 on your machine and start a Linux subsystem. When you reach the point where it asks you to choose a flavor of Linux from the Microsoft Store, install [Ubuntu 20 LTS](https://www.microsoft.com/en-us/p/ubuntu-2004-lts/9n6svws3rx71?activetab=pivot:overviewtab). Create a username and password for your WSL linux account when you start it for the first time.
