@@ -58,6 +58,8 @@ cd /mnt/c/
 git clone git@github.com:zarillion/handynotes-plugins.git
 ```
 
+> ⚠️ If you get `Operation not permitted` errors, the location you are cloning to is not mounted with metadata enabled. You can remount the drive with metadata enabled using: `sudo mount -t drvfs C: /mnt/c -o metadata`
+
 Once cloned, you can install the plugins to your `AddOns/` directory using the `install.py` script. *You must run Windows Terminal as Administrator for the symlink creation to work!*
 
 ```
