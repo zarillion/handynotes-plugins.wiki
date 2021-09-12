@@ -20,10 +20,9 @@ Next we'll install our language dependencies, Lua and Python.
 
 ```
 sudo apt update
-sudo apt install git-lfs tig
+sudo apt install git-lfs tig zip unzip cmake
 sudo apt install python-is-python3 pylint
-sudo apt install lua5.3 liblua5.3-dev luarocks
-sudo luarocks install luacheck
+sudo apt install lua5.3 liblua5.3-dev
 ```
 
 Running the following commands will confirm the versions of each language:
@@ -33,6 +32,29 @@ $ python --version
 Python 3.8.2
 $ lua -v
 Lua 5.3.3  Copyright (C) 1994-2016 Lua.org, PUC-Rio
+```
+
+# Install LuaRocks + Lua Dependencies
+
+Lua uses the `luarocks` package manager to install its dependencies. Ubuntu provides `luarocks` via `apt`, but only at version 2. We need version 3 or greater to install the `lua-format` script.
+
+Install LuaRocks version 3+ using the instructions [on their website](https://luarocks.org/). As of version 3.7.0, the exact instructions were:
+
+```
+wget https://luarocks.org/releases/luarocks-3.7.0.tar.gz
+tar zxpf luarocks-3.7.0.tar.gz
+cd luarocks-3.7.0
+./configure && make && sudo make install
+cd .. && rm -rf luarocks-3.7.0*
+```
+
+This will install LuaRocks into the `/usr/local` tree. Any libraries (rocks) installed with `sudo` will also be installed into `/usr/local`.
+
+Next we install the specific libraries/scripts that we need:
+
+```
+sudo luarocks install luacheck
+sudo luarocks install --server=https://luarocks.org/dev luaformatter
 ```
 
 # Configure Git
