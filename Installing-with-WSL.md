@@ -20,7 +20,7 @@ Next we'll install our language dependencies, Lua and Python.
 
 ```
 sudo apt update
-sudo apt install git-lfs tig zip unzip cmake
+sudo apt install git-lfs tig zip unzip cmake build-essential
 sudo apt install python-is-python3 pylint
 sudo apt install lua5.3 liblua5.3-dev
 ```
