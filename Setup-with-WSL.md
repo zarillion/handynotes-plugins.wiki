@@ -8,9 +8,7 @@ Here I will describe how to install Python and Lua + dependencies inside WSL and
 
 # Enable and Install Ubuntu (latest)
 
-Follow the [instructions here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to enable WSL 2 on your machine and start a Linux subsystem. When you reach the point where it asks you to choose a flavor of Linux from the Microsoft Store, install [Ubuntu 20 LTS](https://www.microsoft.com/en-us/p/ubuntu-2004-lts/9n6svws3rx71?activetab=pivot:overviewtab). Create a username and password for your WSL linux account when you start it for the first time.
-
-> ⚠️ If your subsystem fails with `The virtual machine could not be started because a required feature is not installed`, google the error code (i.e. `0x80370102`) to find solutions. In my case, I had to enable CPU virtualization in my BIOS settings to resolve the error.
+Follow the [instructions here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to enable WSL 2 on your machine and start a Linux subsystem. When you reach the point where it asks you to choose a flavor of Linux from the Microsoft Store, install the latest version of [Ubuntu](https://apps.microsoft.com/detail/9pdxgncfsczv?hl=en-us&gl=US). Create a username and password for your WSL linux account when you start it for the first time.
 
 We also recommend you install [Windows Terminal](https://docs.microsoft.com/en-us/windows/terminal/get-started), which offers a terminal experience closer to [iTerm](https://iterm2.com/) on OSX.
 
@@ -29,7 +27,7 @@ Running the following commands will confirm the versions of each language:
 
 ```
 $ python --version
-Python 3.8.2
+Python 3.10.12
 $ lua -v
 Lua 5.3.3  Copyright (C) 1994-2016 Lua.org, PUC-Rio
 ```
@@ -86,7 +84,7 @@ Once cloned, you can install the plugins to your `AddOns/` directory using the `
 
 ```
 cd /mnt/c/handynotes-plugins
-python install.py -c /mnt/c/Program\ Files\ \(x86\)/World\ of\ Warcraft/_retail_/Interface/Addons
+python scripts/install.py -c /mnt/c/Program\ Files\ \(x86\)/World\ of\ Warcraft/_retail_/Interface/Addons
 ```
 
 Change `_retail_` to `_beta_` or `_ptr_` to install the plugins for Beta/PTR servers.
