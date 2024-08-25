@@ -1,5 +1,7 @@
 Here I will describe how to install Python and Lua + dependencies inside WSL and have VSCode utilize them.
 
+⚠️ This page is deprecated in favor of [using a development container](https://github.com/zarillion/handynotes-plugins/wiki/Setup-with-Dev-Container).
+
 * [Enable and Install Ubuntu](#enable-and-install-ubuntu-latest)
 * [Install Dependencies](#install-dependencies)
 * [Configure Git](#configure-git)
